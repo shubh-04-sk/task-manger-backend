@@ -13,7 +13,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000",
-      "https://task-manger-frontend-wine.vercel.app/",
+      "https://task-manger-frontend-wine.vercel.app",
     ],
   })
 );
